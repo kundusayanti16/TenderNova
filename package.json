@@ -1,0 +1,22 @@
+{
+  "name": "tendernova",
+  "version": "1.0.0",
+  "description": "TenderNova - Full-Stack Government Tender Matchmaking Platform for MSMEs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "seed": "node scripts/seed.js",
+    "test": "node --test tests/matching.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "lucide-react": "^1.84.0",
+    "mongoose": "^9.13.1",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
